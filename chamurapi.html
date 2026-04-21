@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+table, th, td {
+  border:1px solid black;
+  text-align: center;
+  vertical-align: middle;
+  padding: 10px;
+}
+
+/* farby tímov */
+.redbull { background-color: #1E3A8A; color: white; }
+.ferrari { background-color: #DC0000; color: white; }
+.mercedes { background-color: #00D2BE; color: black; }
+.ricciardo { background-color: #FF8700; color: black; }
+
+button {
+  margin-top: 20px;
+  padding: 10px 20px;
+  font-size: 16px;
+  cursor: pointer;
+}
+</style>
+</head>
+<body>
+
+<h2>Naši sponzori</h2>
+
+<table style="width:100%">
+  <tr>
+    <th>závodné číslo</th>
+    <th>meno</th>
+    <th>merch</th>
+    <th>štát</th>
+  </tr>
+  <tr class="redbull">
+    <td>1</td>
+    <td>Max Verstappen</td>
+    <td><a href="https://www.verstappen.com/store" target="_blank" style="color:white;">Oficiálny merch</a></td>
+    <td>Holandsko</td>
+  </tr>
+  <tr class="ferrari">
+    <td>55</td>
+    <td>Carlos Sainz</td>
+    <td><a href="https://store.ferrari.com" target="_blank" style="color:white;">Oficiálny merch</a></td>
+    <td>Španielsko</td>
+  </tr>
+  <tr class="mercedes">
+    <td>44</td>
+    <td>Lewis Washmilton</td>
+    <td><a href="https://www.lewishamilton.com" target="_blank">Oficiálna stránka</a></td>
+    <td>Veľká Británia</td>
+  </tr>
+  <tr class="ricciardo">
+    <td>3</td>
+    <td>Daniel Ricciardo</td>
+    <td><a href="https://enchanté.co" target="_blank">Oficiálna stránka</a></td>
+    <td>Austrália</td>
+  </tr>
+</table>
+
+<button onclick="spinRoulette()">🎲 Roztoč ruletu</button>
+
+<script>
+function spinRoulette() {
+  // 5 farieb - 4 hnusné, 1 pekná
+  const colors = ['#FF00FF','#808000','#00FFFF','#FFA500','#4B0082'];
+  const randomColor = colors[Math.floor(Math.random() * colors.length)];
+  document.body.style.backgroundColor = randomColor;
+}
+</script>
+
+</body>
+</html>
